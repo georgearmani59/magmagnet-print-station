@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magmagnet Print Station for Windows</title>
+<meta name="description" content="Print Magmagnet strips, magnets and photos from the iPad on a Windows PC. One file, one-click install.">
+<link rel="icon" href="favicon.ico">
+<style>
+  :root { --accent: #7B3FE4; --ink: #1d1d24; --muted: #6b6b78; --card: #f4f2fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, "Rubik", Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 64px; }
+  header { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+  header img { width: 80px; height: 80px; border-radius: 18px; }
+  h1 { font-size: 30px; margin: 0; }
+  .sub { color: var(--muted); margin: 4px 0 0; }
+  .download { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; font-size: 22px; font-weight: 700; padding: 20px; border-radius: 16px; margin: 8px 0 10px; }
+  .download:hover { filter: brightness(1.08); }
+  .meta { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 34px; }
+  .card { background: var(--card); border-radius: 16px; padding: 22px 24px; margin-bottom: 18px; }
+  .card h2 { font-size: 18px; margin: 0 0 10px; }
+  ol, ul { margin: 0; padding-inline-start: 22px; }
+  li { margin: 6px 0; }
+  code, kbd { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 1px 6px; font-size: 14px; }
+  .en { direction: ltr; text-align: left; margin-top: 44px; padding-top: 28px; border-top: 1px solid #e6e3ef; }
+  footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>תחנת הדפסה Magmagnet לווינדוס</h1>
+      <p class="sub">המחשב מדפיס את הסטריפים, המגנטים והתמונות שנשלחים מהאייפד</p>
+    </div>
+  </header>
+
+  <a class="download" href="https://github.com/georgearmani59/magmagnet-print-station/releases/latest/download/MagmagnetStation.exe">הורדה לווינדוס</a>
+  <p class="meta">קובץ אחד · ווינדוס 10 / 11 · בלי הורדות נוספות</p>
+
+  <div class="card">
+    <h2>התקנה בשלושה צעדים</h2>
+    <ol>
+      <li>מורידים ופותחים את <code>MagmagnetStation.exe</code>.</li>
+      <li>לוחצים <b>Install</b>. נוצר קיצור דרך בשולחן העבודה ובתפריט התחל, והתחנה נפתחת.</li>
+      <li>באייפד: מדפסת ← <b>הדפסה דרך המק</b> ← מקלידים את הקוד בן 4 הספרות שמופיע במחשב.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>אם ווינדוס מציג "Windows protected your PC"</h2>
+    <p style="margin:0">זו אזהרה רגילה לתוכנה חדשה. לוחצים <b>More info</b> ואז <b>Run anyway</b>.</p>
+  </div>
+
+  <div class="card">
+    <h2>מה צריך</h2>
+    <ul>
+      <li>המחשב והאייפד על <b>אותה רשת Wi-Fi</b> (לא רשת אורחים שמפרידה בין מכשירים).</li>
+      <li>מנהל ההתקן של המדפסת מותקן (למשל DNP DS620 / DS820), והמדפסת מדפיסה מהמחשב.</li>
+      <li>בהתקנה ווינדוס שואל פעם אחת אם לאפשר גישה מהרשת: עונים <b>כן</b>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>עדכון והסרה</h2>
+    <ul>
+      <li>עדכון: מורידים שוב ופותחים. הכפתור יהיה <b>Update</b>, וההגדרות נשמרות.</li>
+      <li>הסרה: הגדרות ← אפליקציות ← Magmagnet Print Station ← הסרה.</li>
+    </ul>
+  </div>
+
+  <section class="en" lang="en">
+    <h2>Magmagnet Print Station for Windows</h2>
+    <p>Your Windows PC prints the strips, magnets and photos sent from Magmagnet on the iPad.</p>
+    <ol>
+      <li>Download and open <code>MagmagnetStation.exe</code> (Windows 10 / 11, nothing else to install).</li>
+      <li>Click <b>Install</b>: shortcuts on the desktop and Start menu, then the station opens.</li>
+      <li>On the iPad: Printer → <b>Magmagnet on Mac</b> → type the 4-digit code shown on the PC.</li>
+    </ol>
+    <p>If Windows shows “Windows protected your PC”, click <b>More info</b> → <b>Run anyway</b>.
+       The PC and the iPad must be on the same Wi-Fi. To update, download and open it again (<b>Update</b>);
+       to remove it, Settings → Apps → Magmagnet Print Station → Uninstall.</p>
+  </section>
+
+  <footer>Magmagnet</footer>
+</main>
+</body>
+</html>
