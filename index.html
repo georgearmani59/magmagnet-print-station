@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Booth Magnet Print Station for Windows</title>
-<meta name="description" content="Print Booth Magnet strips, magnets and photos from the iPad on a Windows PC. One file, one-click install.">
+<meta name="description" content="Print Booth Magnet strips, magnets and photos from the iPad on a Windows PC: one-click Print Station, or DNP Hot Folder over Wi-Fi.">
 <link rel="icon" href="favicon.ico">
 <style>
   :root { --accent: #7B3FE4; --ink: #1d1d24; --muted: #6b6b78; --card: #f4f2fa; }
@@ -63,6 +63,19 @@
     </ul>
   </div>
 
+  <div class="card" id="hot-folder">
+    <h2>דרך נוספת, בלי התוכנה שלנו: תיקייה חמה (Hot Folder)</h2>
+    <p style="margin:0 0 10px">למדפסות DNP. משתמשים בתוכנה החינמית של DNP, והאייפד שומר כל הדפסה בתיקייה משותפת במחשב.</p>
+    <ol>
+      <li>מורידים מהאתר של DNP (<bdi>dnpphoto.com</bdi> ← <bdi>Support</bdi> ← <bdi>Downloads</bdi>) את הדרייבר של המדפסת ואת <bdi>Hot Folder Print</bdi>, ומתקינים את שניהם.</li>
+      <li>פותחים את <bdi>Hot Folder Print</bdi> ובוחרים את המדפסת. נוצרת תיקייה לכל גודל הדפסה. בדיקה: מעתיקים תמונה לתיקייה <bdi>4x6</bdi> והיא מודפסת.</li>
+      <li>משתפים את התיקייה הראשית: קליק ימני ← מאפיינים ← שיתוף ← <bdi>Share…</bdi> ← קריאה/כתיבה. ברשת ה־<bdi>Wi-Fi</bdi> בוחרים „רשת פרטית“.</li>
+      <li>באייפד, באפליקציית קבצים: <b>•••</b> ← התחברות לשרת ← <code dir="ltr">smb://BOOTH-PC</code> (שם המחשב שלכם), ונכנסים עם שם המשתמש והסיסמה של ווינדוס.</li>
+      <li>ב־<bdi>Booth Magnet</bdi>: הגדרות ← מדפסת ← <bdi>תיקייה חמה (Mac / PC)</bdi> ← בחירת תיקייה… ← בוחרים את התיקייה <bdi>4x6</bdi>.</li>
+    </ol>
+    <p style="margin:10px 0 0;color:var(--muted)">תחנת ההדפסה שלמעלה פשוטה יותר ועובדת עם כל מדפסת. התיקייה החמה מתאימה למי שכבר עובד עם <bdi>Hot Folder Print</bdi> של DNP.</p>
+  </div>
+
   <div class="card">
     <h2>עדכון והסרה</h2>
     <ul>
@@ -82,6 +95,17 @@
     <p>If Windows shows “Windows protected your PC”, click <b>More info</b> → <b>Run anyway</b>.
        The PC and the iPad must be on the same Wi-Fi. To update, download and open it again (<b>Update</b>);
        to remove it, Settings → Apps → Booth Magnet Print Station → Uninstall.</p>
+
+    <h3 id="hot-folder-en">Another way, without our program: Hot Folder</h3>
+    <p>For DNP printers. Use DNP's free software; the iPad saves each print into a shared folder on the PC.</p>
+    <ol>
+      <li>From DNP's website (dnpphoto.com → Support → Downloads) download the printer driver and <b>Hot Folder Print</b>, and install both.</li>
+      <li>Open Hot Folder Print and choose your printer. It makes a folder for each print size. Test: copy a photo into the “4x6” folder and it prints.</li>
+      <li>Share the main folder: right-click → Properties → Sharing → Share… → Read/Write. Set your Wi-Fi to <b>Private network</b>.</li>
+      <li>On the iPad, in the Files app: <b>•••</b> → Connect to Server → <code>smb://BOOTH-PC</code> (your PC's name), and sign in with your Windows user name and password.</li>
+      <li>In Booth Magnet: Settings → Printer → <b>Hot Folder (Mac / PC)</b> → Choose Folder… → pick the “4x6” folder.</li>
+    </ol>
+    <p>The Print Station above is simpler and works with any printer. The hot folder suits you if you already use DNP's Hot Folder Print.</p>
   </section>
 
   <footer>Booth Magnet</footer>
